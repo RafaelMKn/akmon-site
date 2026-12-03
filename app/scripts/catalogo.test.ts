@@ -541,7 +541,9 @@ describe('CLI (npm run catalogo)', () => {
   test('curadoria.json do repositório é válida', () => {
     const real = JSON.parse(readFileSync(resolve(import.meta.dirname, '../curadoria.json'), 'utf8'))
     const c = validarCuradoria(real)
-    assert.equal(Object.keys(c.categorias).length, 6)
+    const categorias = Object.keys(c.categorias).sort()
+    assert.ok(categorias.length > 0)
+    assert.deepEqual(Object.keys(c.destaques).sort(), categorias)
     for (const lista of Object.values(c.destaques)) assert.equal(lista.length, 4)
   })
 })
