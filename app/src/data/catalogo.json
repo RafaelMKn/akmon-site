@@ -1,6 +1,6 @@
 {
-  "geradoEm": "2026-12-03T22:59:29.039Z",
-  "commitFonte": "362300cafde5a54e29e261544e30380fd477cc34",
+  "geradoEm": "2026-12-03T23:15:19.427Z",
+  "commitFonte": "433ebbad01c00548ed1330d6fd1ac5beb9e37ea9",
   "categorias": [
     {
       "id": "01",
@@ -1244,6 +1244,147 @@
           "resumo": "Copiloto de tráfego pago (Meta Ads e Google Ads) em PT-BR.",
           "destaque": false,
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/turbina"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "pasta": "08-seguranca-appsec",
+      "nome": "Segurança de Aplicações (AppSec) · testes autorizados",
+      "curto": "AppSec autorizado",
+      "total": 22,
+      "skills": [
+        {
+          "slug": "offensive-api-security",
+          "resumo": "Avalia segurança de APIs REST e GraphQL (BOLA, BFLA e endpoints) somente em testes autorizados ou sistemas próprios.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-api-security"
+        },
+        {
+          "slug": "offensive-sqli",
+          "resumo": "Metodologia de detecção e mitigação de SQL Injection exclusivamente em sistemas próprios ou com autorização por escrito.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-sqli"
+        },
+        {
+          "slug": "offensive-jwt",
+          "resumo": "Audita autenticação baseada em JWT (assinatura, alg e chaves) apenas em engajamentos autorizados ou sistemas próprios.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-jwt"
+        },
+        {
+          "slug": "offensive-ssrf",
+          "resumo": "Verifica vetores de SSRF e proteção de metadados internos somente em alvos próprios ou escopo autorizado por escrito.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-ssrf"
+        },
+        {
+          "slug": "offensive-api-abuse",
+          "resumo": "Advanced API exploitation methodology focused on business logic abuse and sophisticated attack patterns that bypass traditional security controls.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-api-abuse"
+        },
+        {
+          "slug": "offensive-business-logic",
+          "resumo": "Business logic vulnerability testing for web/mobile/API engagements.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-business-logic"
+        },
+        {
+          "slug": "offensive-cicd-pipeline",
+          "resumo": "Comprehensive CI/CD pipeline exploitation methodology covering GitHub Actions injection vectors (expression injection via PR titles and issue bodies, workflow_…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-cicd-pipeline"
+        },
+        {
+          "slug": "offensive-cicd-secrets",
+          "resumo": "Comprehensive secrets extraction methodology targeting CI/CD environments across all major platforms.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-cicd-secrets"
+        },
+        {
+          "slug": "offensive-cloud",
+          "resumo": "Cloud security attack methodology covering AWS, Azure, and GCP.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-cloud"
+        },
+        {
+          "slug": "offensive-deserialization",
+          "resumo": "Insecure deserialization exploitation across Java, PHP, .NET, Python, Node.js, and Ruby.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-deserialization"
+        },
+        {
+          "slug": "offensive-file-upload",
+          "resumo": "File upload vulnerability checklist: MIME type bypass, extension bypass, magic byte manipulation, path traversal in filenames, stored XSS via SVG/HTML upload,…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-file-upload"
+        },
+        {
+          "slug": "offensive-graphql",
+          "resumo": "Offensive methodology for attacking GraphQL APIs during penetration tests and bug bounty engagements.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-graphql"
+        },
+        {
+          "slug": "offensive-idor",
+          "resumo": "IDOR (Insecure Direct Object Reference) testing checklist: object ID enumeration, horizontal/vertical privilege escalation, GUID predictability, indirect refer…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-idor"
+        },
+        {
+          "slug": "offensive-oauth",
+          "resumo": "OAuth 2.0 attack checklist: authorization code interception, redirect_uri bypass, CSRF on OAuth flow, state parameter abuse, open redirector chaining, token le…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-oauth"
+        },
+        {
+          "slug": "offensive-open-redirect",
+          "resumo": "Open redirect vulnerability checklist: parameter identification, bypass techniques (URL encoding, double slashes, CRLF injection, protocol handlers), chaining…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-open-redirect"
+        },
+        {
+          "slug": "offensive-parameter-pollution",
+          "resumo": "HTTP parameter pollution (HPP) checklist: duplicate parameter injection, backend vs frontend parsing differences, WAF bypass via HPP, server-side vs client-sid…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-parameter-pollution"
+        },
+        {
+          "slug": "offensive-race-condition",
+          "resumo": "Race condition (TOCTOU) testing checklist: identifying timing windows, Burp Suite Turbo Intruder, Last-Byte sync technique, rate limit bypass, double-spend att…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-race-condition"
+        },
+        {
+          "slug": "offensive-rce",
+          "resumo": "Remote Code Execution testing checklist: OS command injection, SSTI-to-RCE, deserialization RCE, file upload RCE, XXE with SSRF to RCE, RCE via dependency conf…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-rce"
+        },
+        {
+          "slug": "offensive-request-smuggling",
+          "resumo": "HTTP request smuggling checklist: CL.TE, TE.CL, TE.TE variants, detection with timing and differential responses, WAF bypass, cache poisoning, credential hijac…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-request-smuggling"
+        },
+        {
+          "slug": "offensive-ssti",
+          "resumo": "Dense description covering Server-Side Template Injection across Jinja2, Twig, Freemarker, Velocity, Pebble, Smarty, Mako, Handlebars, ERB, Thymeleaf, EJS, Pug.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-ssti"
+        },
+        {
+          "slug": "offensive-xss",
+          "resumo": "Cross-Site Scripting testing checklist: stored/reflected/DOM/blind XSS discovery, polyglot payloads, CSP bypass, XSS filter bypass, event handler injection, DO…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-xss"
+        },
+        {
+          "slug": "offensive-xxe",
+          "resumo": "XML External Entity injection testing checklist: classic XXE, blind XXE (out-of-band), XXE via file upload (SVG/docx), XXE in SOAP/REST, error-based XXE, XIncl…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-xxe"
         }
       ]
     }
