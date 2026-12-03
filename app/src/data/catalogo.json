@@ -1,6 +1,6 @@
 {
-  "geradoEm": "2026-11-16T18:50:20.814Z",
-  "commitFonte": "9b9e0b431996bedce768dc65557e8c5adefd2571",
+  "geradoEm": "2026-12-03T23:15:19.427Z",
+  "commitFonte": "433ebbad01c00548ed1330d6fd1ac5beb9e37ea9",
   "categorias": [
     {
       "id": "01",
@@ -154,7 +154,7 @@
       "pasta": "02-design-ui-motion-3d",
       "nome": "Design, UI Motion, 3D Web, Vídeo & Criativos",
       "curto": "Design, motion, 3D, vídeo",
-      "total": 32,
+      "total": 34,
       "skills": [
         {
           "slug": "ascii-video",
@@ -233,6 +233,12 @@
           "resumo": "Gera locuções pela API da ElevenLabs e entrega áudio com timings para sincronizar Reels, Shorts e vídeos em motion.",
           "destaque": false,
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/02-design-ui-motion-3d/elevenlabs-motion"
+        },
+        {
+          "slug": "frontend-slides",
+          "resumo": "Cria apresentações HTML 16:9 com animações, 34 templates visuais e estágio fixo, ou converte arquivos PPT/PPTX para web e PDF local.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/02-design-ui-motion-3d/frontend-slides"
         },
         {
           "slug": "gsap-scrolltrigger",
@@ -341,6 +347,12 @@
           "resumo": "Comprehensive skill for Three.js 3D web development.",
           "destaque": false,
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/02-design-ui-motion-3d/threejs-webgl"
+        },
+        {
+          "slug": "vitrine",
+          "resumo": "Transforma dados de métricas em relatório/dashboard HTML autossuficiente e interativo com marca própria, pronto para enviar ao cliente ou imprimir em PDF.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/02-design-ui-motion-3d/vitrine"
         },
         {
           "slug": "web3d-integration-patterns",
@@ -544,22 +556,22 @@
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/spike"
         },
         {
-          "slug": "agy-customizations",
-          "resumo": "Comprehensive guide and reference for the Antigravity Customization System.",
-          "destaque": false,
-          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/agy-customizations"
-        },
-        {
           "slug": "akmon",
           "resumo": "Use em toda requisição de trabalho (skill padrão editável).",
           "destaque": false,
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/akmon"
         },
         {
-          "slug": "antigravity_guide",
-          "resumo": "Provides a comprehensive guide, quick reference, and sitemap for Google Antigravity (AGY), including the Antigravity CLI (agy), Antigravity 2.0, Antigravity ID…",
+          "slug": "antigravity-personalizacao",
+          "resumo": "Orienta e cria customizações do agente Antigravity (regras, skills, plugins, hooks e servidores MCP), indicando onde cada arquivo fica, qual vence em caso de c…",
           "destaque": false,
-          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/antigravity_guide"
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/antigravity-personalizacao"
+        },
+        {
+          "slug": "antigravity-referencia",
+          "resumo": "Responde dúvidas de uso do Antigravity (CLI agy, IDE, aplicativo 2.0 e SDK Python) combinando um mapa offline com a documentação oficial; use quando o usuário…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/antigravity-referencia"
         },
         {
           "slug": "auditoria-infra-hospedagem",
@@ -598,22 +610,52 @@
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/codex"
         },
         {
-          "slug": "create-hook",
-          "resumo": "Create Codex hooks.",
+          "slug": "cursor-cli-config",
+          "resumo": "Consulta e altera as preferências da CLI do Cursor em ~/.cursor/cli-config.json (permissões, modo de aprovação, vim, exibição, sandbox, rede, atribuição de com…",
           "destaque": false,
-          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/create-hook"
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/cursor-cli-config"
         },
         {
-          "slug": "create-rule",
-          "resumo": "Create Codex rules for persistent AI guidance.",
+          "slug": "cursor-cli-statusline",
+          "resumo": "Configura uma linha de status personalizada acima do prompt da CLI do Cursor (statusLine em cli-config.json, com script que lê JSON da sessão); use quando o us…",
           "destaque": false,
-          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/create-rule"
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/cursor-cli-statusline"
         },
         {
-          "slug": "create-skill",
-          "resumo": "Create Codex Agent Skills.",
+          "slug": "cursor-editor-settings",
+          "resumo": "Altera as configurações do usuário do editor Cursor (settings.json do perfil de usuário), preservando o resto do arquivo; use quando o usuário pedir fonte, tam…",
           "destaque": false,
-          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/create-skill"
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/cursor-editor-settings"
+        },
+        {
+          "slug": "cursor-hooks",
+          "resumo": "Cria e edita hooks do Cursor (hooks.json mais scripts ou verificações em prompt) que auditam, bloqueiam, reescrevem entradas ou injetam contexto em eventos do…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/cursor-hooks"
+        },
+        {
+          "slug": "cursor-migracao-para-skills",
+          "resumo": "Converte regras do Cursor aplicadas pelo agente (.mdc sem globs e sem alwaysApply) e comandos de barra (.md) para skills (SKILL.md em pasta própria), preservan…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/cursor-migracao-para-skills"
+        },
+        {
+          "slug": "cursor-rules",
+          "resumo": "Cria regras persistentes do Cursor em arquivos .mdc dentro de .cursor/rules/, escolhendo entre regra sempre ativa, por tipo de arquivo (globs) ou aplicada pelo…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/cursor-rules"
+        },
+        {
+          "slug": "cursor-sdk-guia",
+          "resumo": "Orienta integrações com o SDK TypeScript do Cursor (@cursor/sdk) para rodar agentes em scripts, CI, ações do GitHub, serviços e bots: padrão de chamada, runtim…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/cursor-sdk-guia"
+        },
+        {
+          "slug": "cursor-skill-authoring",
+          "resumo": "Guia a criação de skills de agente para o Cursor (pasta com SKILL.md, frontmatter, descrição, corpo e arquivos de apoio); use quando o usuário quiser criar uma…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/cursor-skill-authoring"
         },
         {
           "slug": "delegated-cli-runtime",
@@ -784,12 +826,6 @@
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/maintaining-custom-forks"
         },
         {
-          "slug": "migrate-to-skills",
-          "resumo": "Convert 'Applied intelligently' Codex rules (.cursor/rules/*.mdc) and slash commands (.cursor/commands/*.md) to Agent Skills format (.cursor/skills/).",
-          "destaque": false,
-          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/migrate-to-skills"
-        },
-        {
           "slug": "migrate-workflows",
           "resumo": "Automatically migrate legacy workflows to modern skills across global and workspace configurations.",
           "destaque": false,
@@ -838,12 +874,6 @@
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/requesting-code-review"
         },
         {
-          "slug": "sdk",
-          "resumo": "Guide users building apps, scripts, CI pipelines, or automations on top of the Codex TypeScript SDK (`@cursor/sdk`).",
-          "destaque": false,
-          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/sdk"
-        },
-        {
           "slug": "sdlc-review",
           "resumo": "Review Kanban handoffs and route verified outcomes.",
           "destaque": false,
@@ -862,22 +892,16 @@
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/simplify-code"
         },
         {
-          "slug": "skill-finder",
-          "resumo": "Search, install, and manage Agent Skills locally and from GitHub, then help decide whether the task really needs a skill or another customization primitive.",
+          "slug": "skill-scout",
+          "resumo": "Procura, instala e gerencia skills de agente: pesquisa num índice local de fontes e, sob demanda, no GitHub e na web, e antes disso avalia se o pedido precisa…",
           "destaque": false,
-          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/skill-finder"
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/skill-scout"
         },
         {
           "slug": "split-to-prs",
           "resumo": "Split current work into small reviewable PRs.",
           "destaque": false,
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/split-to-prs"
-        },
-        {
-          "slug": "statusline",
-          "resumo": "Configure a custom status line in the CLI.",
-          "destaque": false,
-          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/statusline"
         },
         {
           "slug": "storage-timeout-profiling",
@@ -890,18 +914,6 @@
           "resumo": "TDD: enforce RED-GREEN-REFACTOR, tests before code.",
           "destaque": false,
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/test-driven-development"
-        },
-        {
-          "slug": "update-cli-config",
-          "resumo": "View and modify Codex CLI configuration settings in ~/.cursor/cli-config.json.",
-          "destaque": false,
-          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/update-cli-config"
-        },
-        {
-          "slug": "update-cursor-settings",
-          "resumo": "Modify Codex/VSCode user settings in settings.json.",
-          "destaque": false,
-          "url": "https://github.com/RafaelMKn/skills-library/tree/main/05-dev-harness-cli/update-cursor-settings"
         }
       ]
     },
@@ -910,7 +922,7 @@
       "pasta": "06-produtividade-pesquisa-docs",
       "nome": "Produtividade, Pesquisa, Documentos & Mídia",
       "curto": "Produtividade & docs",
-      "total": 37,
+      "total": 40,
       "skills": [
         {
           "slug": "arxiv",
@@ -935,6 +947,12 @@
           "resumo": "Lê, busca, cria e edita notas no vault do Obsidian.",
           "destaque": true,
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/06-produtividade-pesquisa-docs/obsidian"
+        },
+        {
+          "slug": "alambique",
+          "resumo": "Destilador de conteúdo e estudo com revisão espaçada (SM-2) em PT-BR.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/06-produtividade-pesquisa-docs/alambique"
         },
         {
           "slug": "apple-notes",
@@ -991,10 +1009,22 @@
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/06-produtividade-pesquisa-docs/email-inbox-triage"
         },
         {
+          "slug": "esquadro",
+          "resumo": "Auditor de conformidade e qualidade em PT-BR (LGPD, ISO 9001/27001, NRs e fiscalizações).",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/06-produtividade-pesquisa-docs/esquadro"
+        },
+        {
           "slug": "findmy",
           "resumo": "Track Apple devices/AirTags via FindMy.app on macOS.",
           "destaque": false,
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/06-produtividade-pesquisa-docs/findmy"
+        },
+        {
+          "slug": "garimpo",
+          "resumo": "Analista determinístico de planilhas e CSVs em PT-BR usando Python puro.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/06-produtividade-pesquisa-docs/garimpo"
         },
         {
           "slug": "gif-search",
@@ -1133,6 +1163,228 @@
           "resumo": "YouTube transcripts to summaries, threads, blogs.",
           "destaque": false,
           "url": "https://github.com/RafaelMKn/skills-library/tree/main/06-produtividade-pesquisa-docs/youtube-content"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "pasta": "07-negocios-operacoes-comercial",
+      "nome": "Negócios, Operações, Comercial & Financeiro",
+      "curto": "Negócios & operações",
+      "total": 12,
+      "skills": [
+        {
+          "slug": "planta",
+          "resumo": "Define escopo, prazo e retorno de projetos de automação e IA, do briefing à proposta e ao checklist de entrega.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/planta"
+        },
+        {
+          "slug": "fiel",
+          "resumo": "Calcula margem e ponto de equilíbrio para precificar serviços, montar pacotes e avaliar descontos.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/fiel"
+        },
+        {
+          "slug": "cais",
+          "resumo": "Organiza a entrada de novos clientes, com checklist de acessos, escopo combinado e pauta de abertura.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/cais"
+        },
+        {
+          "slug": "ancora",
+          "resumo": "Acompanha a carteira recorrente, identifica renovações e risco de perda de clientes e propõe ações de retenção.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/ancora"
+        },
+        {
+          "slug": "aplauso",
+          "resumo": "Motor de reputação, prova social e indicações em PT-BR.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/aplauso"
+        },
+        {
+          "slug": "baliza",
+          "resumo": "Posicionamento e diferenciação competitiva em PT-BR.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/baliza"
+        },
+        {
+          "slug": "farol",
+          "resumo": "Analista financeiro (mini-CFO) em PT-BR usando CSV local.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/farol"
+        },
+        {
+          "slug": "fisco",
+          "resumo": "Organizador fiscal brasileiro em PT-BR.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/fisco"
+        },
+        {
+          "slug": "missiva",
+          "resumo": "Sistema de e-mail marketing e newsletter em PT-BR.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/missiva"
+        },
+        {
+          "slug": "regua",
+          "resumo": "Controle de recebíveis e régua de cobrança humanizada em PT-BR.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/regua"
+        },
+        {
+          "slug": "tato",
+          "resumo": "Co-piloto de conversas difíceis e negociação em PT-BR.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/tato"
+        },
+        {
+          "slug": "turbina",
+          "resumo": "Copiloto de tráfego pago (Meta Ads e Google Ads) em PT-BR.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/07-negocios-operacoes-comercial/turbina"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "pasta": "08-seguranca-appsec",
+      "nome": "Segurança de Aplicações (AppSec) · testes autorizados",
+      "curto": "AppSec autorizado",
+      "total": 22,
+      "skills": [
+        {
+          "slug": "offensive-api-security",
+          "resumo": "Avalia segurança de APIs REST e GraphQL (BOLA, BFLA e endpoints) somente em testes autorizados ou sistemas próprios.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-api-security"
+        },
+        {
+          "slug": "offensive-sqli",
+          "resumo": "Metodologia de detecção e mitigação de SQL Injection exclusivamente em sistemas próprios ou com autorização por escrito.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-sqli"
+        },
+        {
+          "slug": "offensive-jwt",
+          "resumo": "Audita autenticação baseada em JWT (assinatura, alg e chaves) apenas em engajamentos autorizados ou sistemas próprios.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-jwt"
+        },
+        {
+          "slug": "offensive-ssrf",
+          "resumo": "Verifica vetores de SSRF e proteção de metadados internos somente em alvos próprios ou escopo autorizado por escrito.",
+          "destaque": true,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-ssrf"
+        },
+        {
+          "slug": "offensive-api-abuse",
+          "resumo": "Advanced API exploitation methodology focused on business logic abuse and sophisticated attack patterns that bypass traditional security controls.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-api-abuse"
+        },
+        {
+          "slug": "offensive-business-logic",
+          "resumo": "Business logic vulnerability testing for web/mobile/API engagements.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-business-logic"
+        },
+        {
+          "slug": "offensive-cicd-pipeline",
+          "resumo": "Comprehensive CI/CD pipeline exploitation methodology covering GitHub Actions injection vectors (expression injection via PR titles and issue bodies, workflow_…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-cicd-pipeline"
+        },
+        {
+          "slug": "offensive-cicd-secrets",
+          "resumo": "Comprehensive secrets extraction methodology targeting CI/CD environments across all major platforms.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-cicd-secrets"
+        },
+        {
+          "slug": "offensive-cloud",
+          "resumo": "Cloud security attack methodology covering AWS, Azure, and GCP.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-cloud"
+        },
+        {
+          "slug": "offensive-deserialization",
+          "resumo": "Insecure deserialization exploitation across Java, PHP, .NET, Python, Node.js, and Ruby.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-deserialization"
+        },
+        {
+          "slug": "offensive-file-upload",
+          "resumo": "File upload vulnerability checklist: MIME type bypass, extension bypass, magic byte manipulation, path traversal in filenames, stored XSS via SVG/HTML upload,…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-file-upload"
+        },
+        {
+          "slug": "offensive-graphql",
+          "resumo": "Offensive methodology for attacking GraphQL APIs during penetration tests and bug bounty engagements.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-graphql"
+        },
+        {
+          "slug": "offensive-idor",
+          "resumo": "IDOR (Insecure Direct Object Reference) testing checklist: object ID enumeration, horizontal/vertical privilege escalation, GUID predictability, indirect refer…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-idor"
+        },
+        {
+          "slug": "offensive-oauth",
+          "resumo": "OAuth 2.0 attack checklist: authorization code interception, redirect_uri bypass, CSRF on OAuth flow, state parameter abuse, open redirector chaining, token le…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-oauth"
+        },
+        {
+          "slug": "offensive-open-redirect",
+          "resumo": "Open redirect vulnerability checklist: parameter identification, bypass techniques (URL encoding, double slashes, CRLF injection, protocol handlers), chaining…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-open-redirect"
+        },
+        {
+          "slug": "offensive-parameter-pollution",
+          "resumo": "HTTP parameter pollution (HPP) checklist: duplicate parameter injection, backend vs frontend parsing differences, WAF bypass via HPP, server-side vs client-sid…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-parameter-pollution"
+        },
+        {
+          "slug": "offensive-race-condition",
+          "resumo": "Race condition (TOCTOU) testing checklist: identifying timing windows, Burp Suite Turbo Intruder, Last-Byte sync technique, rate limit bypass, double-spend att…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-race-condition"
+        },
+        {
+          "slug": "offensive-rce",
+          "resumo": "Remote Code Execution testing checklist: OS command injection, SSTI-to-RCE, deserialization RCE, file upload RCE, XXE with SSRF to RCE, RCE via dependency conf…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-rce"
+        },
+        {
+          "slug": "offensive-request-smuggling",
+          "resumo": "HTTP request smuggling checklist: CL.TE, TE.CL, TE.TE variants, detection with timing and differential responses, WAF bypass, cache poisoning, credential hijac…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-request-smuggling"
+        },
+        {
+          "slug": "offensive-ssti",
+          "resumo": "Dense description covering Server-Side Template Injection across Jinja2, Twig, Freemarker, Velocity, Pebble, Smarty, Mako, Handlebars, ERB, Thymeleaf, EJS, Pug.",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-ssti"
+        },
+        {
+          "slug": "offensive-xss",
+          "resumo": "Cross-Site Scripting testing checklist: stored/reflected/DOM/blind XSS discovery, polyglot payloads, CSP bypass, XSS filter bypass, event handler injection, DO…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-xss"
+        },
+        {
+          "slug": "offensive-xxe",
+          "resumo": "XML External Entity injection testing checklist: classic XXE, blind XXE (out-of-band), XXE via file upload (SVG/docx), XXE in SOAP/REST, error-based XXE, XIncl…",
+          "destaque": false,
+          "url": "https://github.com/RafaelMKn/skills-library/tree/main/08-seguranca-appsec/offensive-xxe"
         }
       ]
     }
