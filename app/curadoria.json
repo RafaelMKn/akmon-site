@@ -23,6 +23,14 @@
     "06-produtividade-pesquisa-docs": {
       "nome": "Produtividade, Pesquisa, Documentos & Mídia",
       "curto": "Produtividade & docs"
+    },
+    "07-negocios-operacoes-comercial": {
+      "nome": "Negócios, Operações, Comercial & Financeiro",
+      "curto": "Negócios & operações"
+    },
+    "08-seguranca-appsec": {
+      "nome": "Segurança de Aplicações (AppSec) · testes autorizados",
+      "curto": "AppSec autorizado"
     }
   },
   "destaques": {
@@ -61,6 +69,18 @@
       "competitor-news-monitor",
       "pdf",
       "obsidian"
+    ],
+    "07-negocios-operacoes-comercial": [
+      "planta",
+      "fiel",
+      "cais",
+      "ancora"
+    ],
+    "08-seguranca-appsec": [
+      "offensive-api-security",
+      "offensive-sqli",
+      "offensive-jwt",
+      "offensive-ssrf"
     ]
   },
   "resumos": {
@@ -87,6 +107,14 @@
     "06-produtividade-pesquisa-docs/arxiv": "Busca artigos no arXiv por palavra-chave, autor, categoria ou ID.",
     "06-produtividade-pesquisa-docs/competitor-news-monitor": "Vigia empresas nomeadas e entrega resumos com fonte.",
     "06-produtividade-pesquisa-docs/pdf": "Cria, lê, junta, preenche e edita PDFs, com OCR.",
-    "06-produtividade-pesquisa-docs/obsidian": "Lê, busca, cria e edita notas no vault do Obsidian."
+    "06-produtividade-pesquisa-docs/obsidian": "Lê, busca, cria e edita notas no vault do Obsidian.",
+    "07-negocios-operacoes-comercial/planta": "Define escopo, prazo e retorno de projetos de automação e IA, do briefing à proposta e ao checklist de entrega.",
+    "07-negocios-operacoes-comercial/fiel": "Calcula margem e ponto de equilíbrio para precificar serviços, montar pacotes e avaliar descontos.",
+    "07-negocios-operacoes-comercial/cais": "Organiza a entrada de novos clientes, com checklist de acessos, escopo combinado e pauta de abertura.",
+    "07-negocios-operacoes-comercial/ancora": "Acompanha a carteira recorrente, identifica renovações e risco de perda de clientes e propõe ações de retenção.",
+    "08-seguranca-appsec/offensive-api-security": "Avalia segurança de APIs REST e GraphQL (BOLA, BFLA e endpoints) somente em testes autorizados ou sistemas próprios.",
+    "08-seguranca-appsec/offensive-sqli": "Metodologia de detecção e mitigação de SQL Injection exclusivamente em sistemas próprios ou com autorização por escrito.",
+    "08-seguranca-appsec/offensive-jwt": "Audita autenticação baseada em JWT (assinatura, alg e chaves) apenas em engajamentos autorizados ou sistemas próprios.",
+    "08-seguranca-appsec/offensive-ssrf": "Verifica vetores de SSRF e proteção de metadados internos somente em alvos próprios ou escopo autorizado por escrito."
   }
 }
